@@ -72,9 +72,7 @@ echo
 echo "Installing required packages..."
 
 PACKAGES=(
-    git
     ffmpeg
-    compat-ffmpeg4
     fastfetch
 
     pipewire-pulse
